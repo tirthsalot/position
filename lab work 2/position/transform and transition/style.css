@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.heading::before{
+    content: "🛒";
+    font-size: 50px;
+}
+
+
+.button-1{
+    width: 130px;
+    height: 40px;
+    position: relative;
+    background-color: rgb(13, 98, 155);
+    border-radius: 10px
+
+}
+
+.button-1::after{
+    content: "📍";
+    position: absolute;
+    top: -10px;
+    height: 20px;
+    width: 50px;
+    background-color: rgb(233, 152, 152);
+  border-radius: 5px;
+}
